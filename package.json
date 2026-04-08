@@ -1,0 +1,26 @@
+{
+  "name": "garmin-push",
+  "version": "1.0.0",
+  "description": "Push Claude Coach training plan workouts to Garmin Connect",
+  "type": "module",
+  "main": "garmin_push.mjs",
+  "bin": {
+    "garmin-push": "./garmin_push.mjs"
+  },
+  "scripts": {
+    "start": "node garmin_push.mjs"
+  },
+  "keywords": [
+    "garmin",
+    "garmin-connect",
+    "workout",
+    "training-plan",
+    "claude-coach",
+    "cycling"
+  ],
+  "author": "Taavi Pall",
+  "license": "MIT",
+  "dependencies": {
+    "@flow-js/garmin-connect": "^1.6.16"
+  }
+}
